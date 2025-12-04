@@ -1,0 +1,8 @@
+{
+  "name": "AluWalk 3D - Inventor Viewer",
+  "description": "Visualizzatore immersivo in prima persona per strutture modulari in alluminio esportate da Inventor.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
